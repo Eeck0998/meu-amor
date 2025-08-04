@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Desafio do Amor ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pagina-perguntas">
+  <div class="pontuacao">
+    <img src="imagens/moeda.png" alt="Moeda" />
+    <span id="pontos">0</span>
+  </div>
+
+  <div class="caixa-pergunta">
+    <h2 id="pergunta">Carregando pergunta...</h2>
+    <div id="opcoes" class="opcoes"></div>
+    <button onclick="confirmarResposta()">Confirmar</button>
+    <div id="resultado" class="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+<script>
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.textContent = '❤️';
+    heart.className = 'heart-float';
+    heart.style.left = Math.random() * 100 + 'vw';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 10000);
+  }, 800);
+</script>
+
+
+</body>
+</html>

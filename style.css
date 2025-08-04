@@ -1,0 +1,200 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
+.pagina-inicial {
+  background: linear-gradient(to bottom, #ffccff, #ffe6f0);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  text-align: center;
+}
+
+.fundo-brilhante {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url('https://i.gifer.com/5Vj.gif') center/cover no-repeat;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.conteudo-central {
+  z-index: 1;
+}
+
+.conteudo-central h1 {
+  font-size: 2rem;
+  color: #cc0066;
+  margin-bottom: 90px;
+}
+
+.coracao {
+  width: 200px;
+  height: 200px;
+  background: red;
+  position: relative;
+  margin: auto;
+  transform: rotate(-45deg);
+  cursor: pointer;
+  box-shadow: 0 0 40px pink;
+  animation: pulse 1.5s infinite;
+}
+
+.coracao::before,
+.coracao::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: red;
+  border-radius: 50%;
+}
+
+.coracao::before {
+  top: -100px;
+  left: 0;
+}
+
+.coracao::after {
+  left: 100px;
+  top: 0;
+}
+
+@keyframes pulse {
+  0% {
+    transform: rotate(-45deg) scale(1);
+    box-shadow: 0 0 10px #ff99cc;
+  }
+  50% {
+    transform: rotate(-45deg) scale(1.1);
+    box-shadow: 0 0 30px #ff66b2;
+  }
+  100% {
+    transform: rotate(-45deg) scale(1);
+    box-shadow: 0 0 10px #ff99cc;
+  }
+}
+
+/* Página de perguntas */
+
+.pagina-perguntas {
+  background: linear-gradient(to bottom, #fff0f5, #ffd6e0);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.pontuacao {
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  background: #fff8fb;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ffb3c6;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.pontuacao img {
+  width: 24px;
+  margin-right: 10px;
+}
+
+.caixa-pergunta {
+  max-width: 600px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #ff99cc;
+  text-align: center;
+}
+
+.opcoes {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.opcoes button {
+  padding: 12px;
+  background: #ffe6f0;
+  border: 2px solid #ff99cc;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.opcoes button:hover {
+  background: #ffccdd;
+}
+
+.opcoes button.selecionada {
+  background-color: #ff99cc;
+  color: white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #ff4d88;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.resultado {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.heart-float {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  color: rgba(255, 0, 128, 0.6);
+  animation: float 10s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) translateX(100px);
+    opacity: 0;
+  }
+}
+
+
+
+.botao-romantico {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 230px;
+  background-color: #ff5e99;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.botao-romantico:hover {
+  transform: scale(1.1);
+}

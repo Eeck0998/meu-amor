@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Você Conquistou!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pagina-perguntas">
+  <div class="caixa-pergunta">
+    <h2>🎉 Parabéns! Você conseguiu <span id="pontos"></span> pontos!</h2>
+    <h3>Troque seus pontos por prêmios:</h3>
+    <ul>
+      <li>💋 Beijinho = 350 pontos</li>
+      <li>🤗 Abraço apertado = 400 pontos</li>
+      <li>💏 Beijão de cinema = 650 pontos</li>
+      <li>🎁 Presente surpresa = 860 pontos</li>
+    </ul>
+    <p>Mostre seus pontos para seu amor e escolha seus prêmios! 💝</p>
+  </div>
+
+  <script>
+    const pontos = localStorage.getItem("pontos") || 0;
+    document.getElementById("pontos").innerText = pontos;
+  </script>
+
+<script>
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.textContent = '❤️';
+    heart.className = 'heart-float';
+    heart.style.left = Math.random() * 100 + 'vw';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 10000);
+  }, 800);
+</script>
+
+<p style="text-align: center; font-size: 18px; margin-top: 30px;">
+  Você merece tudo isso e muito mais! Obrigado por me amar, <b>meu amor 💖</b><br>
+  Te amo pra sempre, ass: Eu mesmo o doido 🤗
+</p>
+
+<a href="mensagem.html" class="botao-romantico">❤️ Clique aqui</a>
+
+
+</body>
+</html>

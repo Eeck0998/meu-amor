@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para o Amor da Minha Vida 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pagina-inicial">
+    <div class="fundo-brilhante"></div>
+    <div class="conteudo-central">
+    <h1>Para o Amor da Minha Vida 💘</h1>
+    <div class="coracao" onclick="irParaPerguntas()"></div>
+  </div>
+
+  <script>
+    function irParaPerguntas() {
+      window.location.href = 'perguntas.html';
+    }
+  </script>
+
+<script>
+  setInterval(() => {
+    const heart = document.createElement('div');
+    heart.textContent = '❤️';
+    heart.className = 'heart-float';
+    heart.style.left = Math.random() * 100 + 'vw';
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 10000);
+  }, 700);
+</script>
+
+
+
+
+</body>
+</html>
